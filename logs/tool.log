@@ -1,0 +1,24 @@
+2025-06-10 20:53:18,878 - INFO - Starting recon for www.youtube.com
+2025-06-10 20:53:18,878 - INFO - Performing WHOIS lookup
+2025-06-10 20:53:18,878 - INFO - Performing DNS enumeration
+2025-06-10 20:53:19,253 - INFO - Enumerating subdomains
+2025-06-10 20:53:19,301 - INFO - Performing Port Scanning
+2025-06-10 20:53:29,433 - INFO - Grabbing Banners
+2025-06-10 20:53:41,550 - INFO - Detecting Technologies
+2025-06-10 20:53:41,551 - INFO - Recon completed
+2025-06-10 20:57:44,645 - INFO - Starting recon for youtube.com
+2025-06-10 20:57:44,645 - INFO - Performing WHOIS lookup
+2025-06-10 20:57:44,645 - INFO - Performing DNS enumeration
+2025-06-10 20:57:44,988 - INFO - Enumerating subdomains
+2025-06-10 20:57:45,020 - INFO - Performing Port Scanning
+2025-06-10 20:57:55,151 - INFO - Grabbing Banners
+2025-06-10 20:58:07,269 - INFO - Detecting Technologies
+2025-06-10 20:58:07,270 - INFO - Recon completed
+2025-06-10 21:00:37,450 - INFO - Starting recon for youtube.com
+2025-06-10 21:00:37,450 - INFO - Performing WHOIS lookup
+2025-06-10 21:00:39,831 - INFO - Performing DNS enumeration
+2025-06-10 21:00:39,869 - INFO - Enumerating subdomains
+2025-06-10 21:00:39,897 - INFO - Performing Port Scanning
+2025-06-10 21:00:50,113 - INFO - Grabbing Banners
+2025-06-10 21:01:02,341 - INFO - Detecting Technologies
+2025-06-10 21:01:02,342 - INFO - Recon completed
